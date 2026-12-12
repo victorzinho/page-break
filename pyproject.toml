@@ -44,6 +44,7 @@ quote-style = "single"
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "UP"]
+preview = true
 
 [tool.basedpyright]
 include = ["src", "tests", "typings"]

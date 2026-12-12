@@ -11,6 +11,7 @@ def test_convert_passes_options_to_the_pipeline(
 ) -> None:
     # GIVEN
     calls: list[dict[str, object]] = []
+
     def fake_convert_score(**kwargs: object) -> list[int]:
         calls.append(kwargs)
         return []
@@ -65,6 +66,7 @@ def test_convert_rejects_threshold_without_global_binarization(capsys: pytest.Ca
 def test_gui_runs_streamlit_on_the_bundled_app(monkeypatch: pytest.MonkeyPatch) -> None:
     # GIVEN
     commands: list[list[str]] = []
+
     def fake_call(command: list[str]) -> int:
         commands.append(command)
         return 0

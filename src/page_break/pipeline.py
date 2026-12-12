@@ -87,4 +87,3 @@ def convert_score(
     finally:
         if cleanup_dir and working_dir.exists():
             shutil.rmtree(working_dir)
-
